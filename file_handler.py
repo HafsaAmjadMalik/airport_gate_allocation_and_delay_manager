@@ -57,7 +57,7 @@ def read_flights(filename="flights.csv"):
     except FileNotFoundError:
         print("Error:", filename, "not found!")
     except KeyError:
-        print("Error:", filename, "incorrectc columns!")
+        print("Error:", filename, "incorrect columns!")
     return flights
 
 
@@ -78,9 +78,9 @@ def read_gates(filename="gates.csv"):
                 seen_ids.add(row["gate_id"])
                 gates.append(row)
     except FileNotFoundError:
-        print("Error:", filename, "nahi mili!")
+        print("Error:", filename, "not found!")
     except KeyError:
-        print("Error:", filename, "ke column names ghalat hain!")
+        print("Error:", filename, " has incorrect columns!")
     return gates
 
 
@@ -107,7 +107,7 @@ def save_allocation(results, filename="allocation.csv"):
             writer.writeheader()                             # heading row
             for r in results:
                 writer.writerow(r)
-        print("Result save ho gaya:", filename)
+        print("Result saved successfully! :", filename)
     except PermissionError:
         print("Error: file is open in another program (close Excel and try again).")
 
@@ -119,7 +119,7 @@ def delete_file(filename):
         print(filename, "deleted.")
         return True
     else:
-        print(filename, "doesnt exist.")
+        print(filename, "does not exist.")
         return False
 
 if __name__ == "__main__":
