@@ -1,0 +1,11 @@
+gate_id,max_size,terminal
+G1,M,T1
+G2,L,T2
+G3,L,T3
+G4,M,T4
+G5,S,T5
+G6,S,T5
+G7,S,T6
+G8,M,T2
+G9,M,T3
+G10,M,T4

@@ -1,0 +1,11 @@
+flight_no,airline,aircraft_id,size,arrival_hour,departure_hour,delay_min
+PK202,PIA,AP-BHA,M,12,14,200
+PK201,PIA,AP-BHB,L,13,15,100
+PK208,PIA,AP-BHC,S,14,15,60
+EK101,Airblue,AP-EDA,M,15,17,50
+EK102,Airblue,AP-EDB,L,16,18,40
+EK303,Airblue,AP-EDA,M,18,20,30
+FZ221,Emirates,A6-EQA,L,18,20,30
+FZ222,Emirates,A6-EQB,L,19,21,30
+FZ909,Emirates,A6-EQA,L,21,23,10
+PK009,pia,ZZ-GH,M,6,20,150
